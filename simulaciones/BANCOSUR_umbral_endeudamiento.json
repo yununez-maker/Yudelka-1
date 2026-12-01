@@ -1,0 +1,46 @@
+{
+  "titulo": "BANCOSUR · subir el umbral de endeudamiento del riesgo bajo del 35 % al 40 %",
+  "descripcion": "Se evalúan las mismas 1 000 solicitudes con la política 1.0.0 y con la 1.0.1, y se comparan los resultados. Las solicitudes son sintéticas: no son datos reales.",
+  "actual": {
+    "modelo": "BANCOSUR_Tarjeta",
+    "etiqueta": "Política 1.0.0"
+  },
+  "nueva": {
+    "modelo": "BANCOSUR_Tarjeta_v1_0_1",
+    "etiqueta": "Política 1.0.1"
+  },
+  "casos": "BANCOSUR_solicitudes.csv",
+  "id": "id",
+  "comparar": [
+    {
+      "campo": "Nivel de riesgo",
+      "tipo": "categoria",
+      "orden": [
+        "Bajo",
+        "Medio",
+        "Alto"
+      ]
+    },
+    {
+      "campo": "Resultado de la solicitud.decisión",
+      "tipo": "categoria",
+      "orden": [
+        "Aprobar",
+        "Revisar",
+        "Denegar"
+      ],
+      "etiqueta": "Decisión"
+    },
+    {
+      "campo": "Resultado de la solicitud.límite concedido",
+      "tipo": "numero",
+      "unidad": "€",
+      "etiqueta": "Límite concedido"
+    }
+  ],
+  "mostrar": [
+    "Perfil financiero.puntuación del modelo",
+    "Perfil financiero.ratio de endeudamiento",
+    "Perfil financiero.ingresos anuales"
+  ]
+}

@@ -1,0 +1,6 @@
+target/
+/modelos
+.idea/
+.vscode/
+*.log
+informe/
